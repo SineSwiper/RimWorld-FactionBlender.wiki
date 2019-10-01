@@ -14,7 +14,7 @@ Do you have a dinosaur mod loaded in?  Faction Blender is only going to use what
 
 ### So, which race/animal mods does it support?
 
-It would be easier to list off what it doesn't support, which is in the Known Issues section above.  It dynamically looks for all pawn types and adds them in the two factions.
+It would be easier to list off what it doesn't support, which is on the [Blacklisted Pawn Kinds page](https://github.com/SineSwiper/RimWorld-FactionBlender/wiki/Blacklisted-Pawn-Kinds).  It dynamically looks for all pawn types and adds them in the two factions.
 
 If you find a race/animal mod that doesn't work, let me know, and I'll either fix it or filter them out.
 
@@ -30,7 +30,9 @@ As this is a faction mod, the faction won't auto-appear in existing save games. 
 
 ### How do I disable some pawn from appearing?
 
-There are a few options in the Faction Blender config to filter creatures and pawns, based on minimum or maximum combat power.
+There are a few options in the Faction Blender config to filter creatures and pawns, based on minimum or maximum combat power.  Under Options, Mod Settings, look for Faction Blender:
+
+![FB Mod Settings](https://i.imgur.com/M2v5ARx.png)
 
 The last two options also allows you to filter creatures based on their default faction type and race definition name, respectively.  If you [poke around in the XML files for the race mod](https://github.com/SineSwiper/RimWorld-FactionBlender/wiki/Finding-PawnKindDefs), you can find the "PawnKindDef" (pawn kind definition) for that race and look for its "defaultFactionType" and "defName" (or "race").  The debug window may also warn of badly-behaving pawns and give you these names for you.
 
@@ -66,4 +68,4 @@ Also, HAR2.0 is required by just about every race mod Steam has to offer, so I d
 
 ### I found a bug.  How can I submit a fix?
 
-You're reading this FAQ on the GitHub Faction Blender project page.  The source code and issue trackers are also available here.  Just submit a PR or bug report.
+You're reading this FAQ on the GitHub Faction Blender project page.  The source code and issue trackers are also available here.  Just submit a PR or [bug report](https://github.com/SineSwiper/RimWorld-FactionBlender/issues).
