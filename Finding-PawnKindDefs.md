@@ -35,6 +35,7 @@ For example, here's the definition data for a [Mechathrumbo](https://github.com/
 * The defName is "GR_Mechathrumbo", which identifies that specific pawn kind.
 * The race is also "GR_Mechathrumbo", which can be used for the "Excluded pawn kinds by race" blacklist
 * The combat power is 1000, which is quite high, and isn't going to come stomping ten-at-a-time for a 500-point raid.
+* If it had a default faction type, it would be listed under "defaultFactionType", which is used for the other blacklist option.
 * The parent class is "AnimalKindBase", which is a vanilla RimWorld class that describes other properties for all animals.  Some mods might create their own parent classes, which would give you even more information.
 
 ### Method #3: Search the mods folder
