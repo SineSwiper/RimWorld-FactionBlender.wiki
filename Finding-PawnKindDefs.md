@@ -20,13 +20,13 @@ Believe or not, it's usually pretty easy to just find the PawnKindDef straight f
 
 1. Find the Steam page for the mod in question.  Look for whatever link they have to go to their GitHub page for the source code.  If you can't find it, try a Google search for "RimWorld <mod> GitHub".
 
-![GitHub search example](https://i.imgur.com/GzPKXvr.png)
-
 2. While still on their repository page, search for the race or pawn name you're looking for on the search bar in the upper-left corner.  Be sure to limit the results to "In this repository".
 
-![GitHub search results example](https://i.imgur.com/42khjko.png)
+![GitHub search example](https://i.imgur.com/GzPKXvr.png)
 
 3. You'll might get a bunch of results.  Look only for XML files referencing either the ThingDef or PawnKindDef you're looking for.
+
+![GitHub search results example](https://i.imgur.com/42khjko.png)
 
 For example, here's the definition data for a [Mechathrumbo](https://github.com/juanosarg/GeneticRim/blob/e6061a64ab0a96215197f505c94688c8f32e2e16/Defs/ThingDefs_Races/Races_Animal_Mechanoidhybrids.xml#L1244), found by simply looking for "Mechathrumbo" on the source code page.  From there we can find out:
 
@@ -34,3 +34,11 @@ For example, here's the definition data for a [Mechathrumbo](https://github.com/
 * The race is also "GR_Mechathrumbo", which can be used for the "Excluded pawn kinds by race" blacklist
 * The combat power is 1000, which is quite high, and isn't going to come stomping ten-at-a-time for a 500-point raid.
 * The parent class is "AnimalKindBase", which is a vanilla RimWorld class that describes other properties for all animals.  Some mods might create their own parent classes, which would give you even more information.
+
+### Method #3: Search the mods folder
+
+If you already installed the mod, you can just look for the XML file right there.  For Windows users using Steam, you will probably find the mod somewhere in: `C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\<Steam Mod ID>`
+
+The Steam mod ID is the 10-digit ID you see in the URL when you're looking at the main Steam mod page.  For example, [Faction Blender's Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=1734490820) has the ID of 1734490820.  (But, you're going to be looking for the ID for a different mod.)
+
+From there, you can either poke around in the `Defs` folder or use some sort of "Find in Files" function to search for the race name, similar to the GitHub method above.  Notepad++ has this functionality.  Windows 10 has it, too, but you have to fix some settings in Indexing Options to get it to work.
