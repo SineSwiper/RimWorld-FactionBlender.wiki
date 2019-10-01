@@ -9,9 +9,9 @@ _NOTE: Some of these methods might give you access to details about the pawn kin
 If one pawn from a Faction Blender faction attacks another pawn from the same faction, the mod will let you know in the debug logs.  So, turn on dev mode in RimWorld, and check the debug log (first dev mode icon).  You might see a message like this:
 
 ```
-[FactionBlender] Friendly faction attack (MeleeAttack) between SomeGuy and SomeOtherGuy.  The
-pawn type may need to be blacklisted in the Faction Blender configuration.  (Race: SOM_SomeRace,
-defaultFactionType: SOM_Faction)
+[FactionBlender] Friendly faction attack (MeleeAttack) between SomeGuy and SomeOtherGuy.
+The pawn type may need to be blacklisted in the Faction Blender configuration.  (Race:
+SOM_SomeRace, defaultFactionType: SOM_Faction)
 ```
 
 This isn't everything, but at least it gives you the exact string to use in one of the exclusion config options.  Or you can use it to search for more information in one of the other methods below.
