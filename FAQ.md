@@ -32,13 +32,13 @@ As this is a faction mod, the faction won't auto-appear in existing save games. 
 
 There are a few options in the Faction Blender config to filter creatures and pawns, based on minimum or maximum combat power.
 
-The last two options also allows you to filter creatures based on their default faction type and race definition name, respectively.  If you poke around in the XML files for the race mod, you can find the "PawnKindDef" (pawn kind definition) for that race and look for its "defaultFactionType" and "defName" (or "race").  The debug window may also warn of badly-behaving pawns and give you these names for you.
+The last two options also allows you to filter creatures based on their default faction type and race definition name, respectively.  If you [poke around in the XML files for the race mod](https://github.com/SineSwiper/RimWorld-FactionBlender/wiki/Finding-PawnKindDefs), you can find the "PawnKindDef" (pawn kind definition) for that race and look for its "defaultFactionType" and "defName" (or "race").  The debug window may also warn of badly-behaving pawns and give you these names for you.
 
 Filtering in this way, especially with faction types, usually removes multiple pawn types from the pool, though.  Part of the fun of getting a FB raid is seeing all of the different variety of pawns, so pawn filtering should only be done for getting rid of problem pawns that have bugs or are improperly balanced (ie: doesn't have an appropriate combat power).  Please report any of those type of bugs to the pawn/faction mod owner.
 
 ### Actually, I really am getting some pawn stomping me in the ground.  What's wrong with the mod?
 
-A vast majority of these cases has to do with a race mod having a pawn kind with an improperly balanced combat power stat.  If you poke around in the XML files for the race mod, you can find the "PawnKindDef" (pawn kind definition) for that race and see its "combatPower" stat, either on the pawn kind you're looking for or on a parent class.  
+A vast majority of these cases has to do with a race mod having a pawn kind with an improperly balanced combat power stat.  If you [poke around in the XML files for the race mod](https://github.com/SineSwiper/RimWorld-FactionBlender/wiki/Finding-PawnKindDefs), you can find the "PawnKindDef" (pawn kind definition) for that race and see its "combatPower" stat, either on the pawn kind you're looking for or on a parent class.  
 
 The combat power should be appropriately sized for that pawn kind, based on what kind of weapons & armor it gets, and the general difficulty level of the fight.  This stat is the primary factor in the raid size algorithm, so it's critical that it's not too low.  Big OP creatures are okay to have in the game for raids, but the combat power needs to match their difficulty.
 
