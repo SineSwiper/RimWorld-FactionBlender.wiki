@@ -19,3 +19,7 @@ Xenomorphs have a similar cooperation problem.  Some types sort-of behave, but t
 ### Insect Queens from Better Infestations mod
 
 The Queens don't like attack the base or follow the raid leader at all.  They just wander around, gather resources, hunt nearby creatures, and pretend to ignore their own faction.  This isn't very becoming of a trained Faction Blender animal.
+
+### Boats
+
+Boats aren't animals, despite the mod pretending they are.  Boats can't exactly raid a base on land, either.
