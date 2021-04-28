@@ -26,7 +26,7 @@ And if you're still afraid of certain creatures, you can adjust the sliders in t
 
 ### Is this mod save-game compatible?
 
-As this is a faction mod, the faction won't auto-appear in existing save games.  However, you can use Orion's [Faction Discovery mod](https://steamcommunity.com/sharedfiles/filedetails/?id=751841890) to add it in.  Keep in mind that Orion's mod will add any missing factions not in your current save game, so if you used KV's [Faction Control mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1509102551) to turn off certain factions, those may return with Orion's mod.
+Yes, but only if you use the [Vanilla Expanded Framework](https://steamcommunity.com/workshop/filedetails/?id=2023507013).  If that's installed, it will ask to add the two factions in the next time you load.
 
 ### How do I disable some pawn from appearing?
 
