@@ -2,11 +2,13 @@
 
 ### How many factions does this add again?
 
-Two: one civil faction and one pirate faction.  This is on top of whatever other factions are loaded in, including the default pirate faction.
+Two or three: one civil faction, one pirate faction, and if you have Ideology, a ideologically-looser clan.  This is on top of whatever other factions are loaded in, including the default pirate faction.
 
 ### Another pirate band?  I just want to use yours.
 
-If you want to adjust factions, I highly recommend using KV's excellent [Faction Control mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1509102551).  You can turn on or off the two FB factions, too.  Keep in mind that KV's mod only applies to new games.
+RimWorld v1.3 already has adjustments for factions within New Colony creation, so you're welcome to drop the default pirates and use the ones in Faction Blender.  Or just dump many of them and add as many FB factions as you want.
+
+Otherwise, pre-v1.3, if you want to adjust factions, I highly recommend using KV's excellent [Faction Control mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1509102551).  You can turn on or off the two FB factions, too.  Keep in mind that KV's mod only applies to new games.
 
 ### Where are the dinosaurs?  I thought you said there were dinosaurs?
 
@@ -26,7 +28,7 @@ And if you're still afraid of certain creatures, you can adjust the sliders in t
 
 ### Is this mod save-game compatible?
 
-Yes, but only if you use the [Vanilla Expanded Framework](https://steamcommunity.com/workshop/filedetails/?id=2023507013).  If that's installed, it will ask to add the two factions in the next time you load.
+Yes, but only if you use the [Vanilla Expanded Framework](https://steamcommunity.com/workshop/filedetails/?id=2023507013).  If that's installed, it will ask to add the FB factions in the next time you load.
 
 ### How do I disable some pawn from appearing?
 
