@@ -23,3 +23,7 @@ The Queens don't like attack the base or follow the raid leader at all.  They ju
 ### Boats
 
 Boats aren't animals, despite the mod pretending they are.  Boats can't exactly raid a base on land, either.
+
+### Golems from RimWorld of Magic
+
+These pawns really don't have any code for hostilities, as it assumes they are always under your control.
